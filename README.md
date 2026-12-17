@@ -48,7 +48,7 @@ Je m'intéresse aussi à la **transformation digitale des entreprises** dans des
 | **Big Data & Automatisation** | Kafka, Elasticsearch, Kibana, Docker, DVC, CI/CD GitHub Actions, Git |
 | **Machine learning & IA** | MLOps (HuggingFace, DVC), fine-tuning ResNet18, Word2Vec, usage régulier de l'IA générative |
 | **Maths & Statistiques** | Statistiques descriptives, données de panel, régression logistique, séries temporelles (ARMA, ARIMA), économétrie, PageRank |
-| **Modélisation & documentation** | Dataverse, modélisation de données, dossier fonctionnel, rapports |
+| **Conception & documentation** | Modélisation de données, parcours utilisateur et workflows, cahier des charges, dossier fonctionnel, rapports |
 | **Langues** | Français (langue maternelle) · Anglais (A2) · Arabe (B1) |
 
 ---
@@ -57,26 +57,31 @@ Je m'intéresse aussi à la **transformation digitale des entreprises** dans des
 
 > 💡 Clique sur une carte pour accéder au code, aux notebooks et à la documentation de chaque projet.
 
-### 🔴 Big Data & Streaming
-
-[![Projet-DataScience-](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=Projet-DataScience-&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/Projet-DataScience-)
-[![bidabi-projet-bigdata](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=bidabi-projet-bigdata&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/bidabi-projet-bigdata)
-
-| Projet | Description | Stack |
-|---|---|---|
-| [🫀 Surveillance de la tension artérielle](https://github.com/awatifbechir14-blip/Projet-DataScience-) | Pipeline temps réel Kafka → Elasticsearch → Kibana : ingestion des mesures, détection d'anomalies (3 seuils d'alerte, seuils FHIR), alertes et tableaux de bord de suivi, le tout dans 5 services Docker | `Python` `Kafka` `Elasticsearch` `Kibana` `Docker` |
-| [📦 BIDABI Projet Big Data](https://github.com/awatifbechir14-blip/bidabi-projet-bigdata) | Architecture distribuée et traitement de données à grande échelle | `Python` `Big Data` |
-
 ### 📊 Analyse de données & Économétrie
 
-[![Projet-R-Dataviz](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=Projet-R-Dataviz&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/Projet-R-Dataviz)
+[![econometrie-qualitative-logit-r](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=econometrie-qualitative-logit-r&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/econometrie-qualitative-logit-r)
 [![classicmodels-analysis](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=classicmodels-analysis&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/classicmodels-analysis)
 
 | Projet | Description | Stack |
 |---|---|---|
-| [📈 Modèles de régression logistique](https://github.com/awatifbechir14-blip/Projet-R-Dataviz) | Logit ordonné (données Yuka : AUC 0,9967, pseudo-R² de 0,875) et logit binaire (EURO STOXX 600) : variables significatives, comparaison AIC / BIC, graphiques ggplot2 | `R` `ggplot2` `Logit` `Économétrie` |
-| [🗃️ Analyse SQL — ClassicModels](https://github.com/awatifbechir14-blip/classicmodels-analysis) | Plus de 20 requêtes avancées sur 8 tables MySQL (window functions, CTE, triggers, procédures stockées), indicateurs de ventes et de clients, visualisations Python | `MySQL` `Python` `pandas` `seaborn` |
-| [📚 SQL — cours et exercices](https://github.com/awatifbechir14-blip/SQL_cours) | Notebooks SQL progressifs : DDL, DML, DQL, fonctions avancées | `SQL` `MySQL` |
+| [📈 Économétrie qualitative — logit ordonné et binaire](https://github.com/awatifbechir14-blip/econometrie-qualitative-logit-r) | Projet M1 en binôme avec Nabiha Mahfooz. Logit ordonné sur les notes Yuka (1 000 produits : pseudo-R² de 0,875, AUC de 0,9967, test de Brant) et logit binaire sur l'enquête CDP (552 entreprises : AUC de 0,74, comparaison de modèles par AIC / BIC) | `R` `polr` `pROC` `Économétrie` |
+| [🗃️ Analyse SQL et Python — ClassicModels](https://github.com/awatifbechir14-blip/classicmodels-analysis) | Projet M1 en binôme avec Nabiha Mahfooz. Requêtes SQL avancées, procédures stockées, fonctions et triggers, visualisations Python et notebooks d'analyse (RFM, corrélations, temporel, panier de produits, performance des employés) | `MySQL` `Python` `pandas` `seaborn` |
+
+### 🧩 Conception & Business Intelligence
+
+[![unigo-covoiturage-etudiant-conception](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=unigo-covoiturage-etudiant-conception&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/unigo-covoiturage-etudiant-conception)
+
+| Projet | Description | Stack |
+|---|---|---|
+| [🚗 UniGo — application de covoiturage étudiant](https://github.com/awatifbechir14-blip/unigo-covoiturage-etudiant-conception) | Projet MasterLab, groupe de 8 étudiants (Masters BIDABI et Conseil). Conception fonctionnelle : parcours utilisateur, 7 écrans, workflows passager et conducteur, modèle de données, flux d'automatisation et KPI. Cahier des charges de 36 pages et livrable technique de 48 pages | `Conception fonctionnelle` `Modélisation` `draw.io` |
+
+### 🔴 Big Data & Streaming
+
+[![Projet-DataScience-](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=Projet-DataScience-&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/Projet-DataScience-)
+
+| Projet | Description | Stack |
+|---|---|---|
+| [🫀 Surveillance de la tension artérielle](https://github.com/awatifbechir14-blip/Projet-DataScience-) | Pipeline temps réel Kafka → Elasticsearch → Kibana : ingestion des mesures, détection d'anomalies (3 seuils d'alerte, seuils FHIR), alertes et tableaux de bord de suivi, le tout dans 4 services Docker | `Python` `Kafka` `Elasticsearch` `Kibana` `Docker` |
 
 ### 🤖 Machine Learning & MLOps
 
