@@ -18,8 +18,8 @@
 
 <div align="center">
 
-**Stage de fin d'études — 6 mois, début 2027 (mars idéalement)**
-Data Analyse · Business Intelligence · Data & Méthodes
+**Stage de fin d'études — 6 mois, début 2027 (mars idéalement)**<br>
+Data Analyse · Business Intelligence · Data & Méthodes<br>
 📍 Île-de-France · mobile en France métropolitaine
 
 </div>
@@ -34,8 +34,8 @@ Ce que j'aime dans la data, c'est aller **au-delà des chiffres** : comprendre c
 
 Je m'intéresse aussi à la **transformation digitale des entreprises** dans des contextes à ressources limitées, notamment pour le secteur logistique en Afrique subsaharienne.
 
-🔭 **En ce moment** : économétrie de panel sur l'aide publique au développement · Word2Vec et PageRank · Clean Code et POO Python (détecteur d'anomalies et de fraude, projet de groupe)
-🌱 **Je me forme à** : Power BI (DAX, Power Query) · Dataiku
+🔭 **En ce moment** : économétrie de panel sur l'aide publique au développement · Word2Vec et PageRank · Clean Code et POO Python (détecteur d'anomalies et de fraude, projet de groupe)<br>
+🌱 **Je me forme à** : Power BI (DAX, Power Query) · Dataiku<br>
 📜 **Certifications en préparation** : Microsoft Power BI · Dataiku Core Designer
 
 ---
