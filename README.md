@@ -5,6 +5,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=2F5597&center=true&vCenter=true&repeat=true&width=650&height=35&lines=%C3%89tudiante+M2+BIDABI+%E2%80%94+Sorbonne+Paris+Nord;Data+Analyse+%7C+Business+Intelligence+%7C+Big+Data;Recherche+un+stage+de+fin+d'%C3%A9tudes+%E2%80%94+d%C3%A9but+2027;Transformer+la+donn%C3%A9e+en+d%C3%A9cisions+concr%C3%A8tes" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Awatif%20Bechir%20Youssouf-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/awatif-bechir-youssouf-447813258/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-awatifbechir14--blip.github.io-2F5597?style=for-the-badge&logo=githubpages&logoColor=white)](https://awatifbechir14-blip.github.io)
 [![GitHub](https://img.shields.io/badge/GitHub-awatifbechir14--blip-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/awatifbechir14-blip)
 [![Email](https://img.shields.io/badge/Email-awatifbechir14@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awatifbechir14@gmail.com)
 
@@ -188,6 +189,7 @@ Université Évry Paris-Saclay · 2022 – 2025
 Je recherche un **stage de fin d'études de 6 mois, début 2027** (mars idéalement), en Data Analyse ou Business Intelligence, et je suis ouverte à toute collaboration sur des projets **data**, **BI** ou **machine learning**.
 
 [![LinkedIn](https://img.shields.io/badge/Me%20contacter%20sur%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/awatif-bechir-youssouf-447813258/)
+[![Portfolio](https://img.shields.io/badge/Voir%20mon%20portfolio-2F5597?style=for-the-badge&logo=githubpages&logoColor=white)](https://awatifbechir14-blip.github.io)
 [![Email](https://img.shields.io/badge/M'%C3%A9crire%20un%20mail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:awatifbechir14@gmail.com)
 
 </div>
