@@ -77,10 +77,12 @@ Je m'intéresse aussi à la **transformation digitale des entreprises** dans des
 
 ### 🔴 Big Data & Streaming
 
+[![pyspark-homicides-usa-analyse-exploratoire](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=pyspark-homicides-usa-analyse-exploratoire&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/pyspark-homicides-usa-analyse-exploratoire)
 [![Projet-DataScience-](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=Projet-DataScience-&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/Projet-DataScience-)
 
 | Projet | Description | Stack |
 |---|---|---|
+| [🔍 Homicides aux États-Unis — analyse exploratoire PySpark](https://github.com/awatifbechir14-blip/pyspark-homicides-usa-analyse-exploratoire) | Projet de groupe M1 : 910 416 homicides du FBI (1976-2024) analysés avec PySpark ; ma part : l'analyse exploratoire (évolution, États, armes, profil des victimes, affaires non résolues) et la présentation orale | `Python` `PySpark` `Google Colab` |
 | [🫀 Surveillance de la tension artérielle](https://github.com/awatifbechir14-blip/Projet-DataScience-) | Pipeline temps réel Kafka → Elasticsearch → Kibana : ingestion des mesures, détection d'anomalies (3 seuils d'alerte, seuils FHIR), alertes et tableaux de bord de suivi, le tout dans 4 services Docker | `Python` `Kafka` `Elasticsearch` `Kibana` `Docker` |
 
 ### 🤖 Machine Learning & MLOps
