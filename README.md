@@ -61,11 +61,13 @@ Je m'intéresse aussi à la **transformation digitale des entreprises** dans des
 
 [![econometrie-qualitative-logit-r](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=econometrie-qualitative-logit-r&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/econometrie-qualitative-logit-r)
 [![classicmodels-analysis](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=classicmodels-analysis&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/classicmodels-analysis)
+[![reseaux-sociaux-bien-etre-mental-python](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=reseaux-sociaux-bien-etre-mental-python&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/reseaux-sociaux-bien-etre-mental-python)
 
 | Projet | Description | Stack |
 |---|---|---|
 | [📈 Économétrie qualitative — logit ordonné et binaire](https://github.com/awatifbechir14-blip/econometrie-qualitative-logit-r) | Projet M1 en binôme avec Nabiha Mahfooz. Logit ordonné sur les notes Yuka (1 000 produits : pseudo-R² de 0,875, AUC de 0,9967, test de Brant) et logit binaire sur l'enquête CDP (552 entreprises : AUC de 0,74, comparaison de modèles par AIC / BIC) | `R` `polr` `pROC` `Économétrie` |
 | [🗃️ Analyse SQL et Python — ClassicModels](https://github.com/awatifbechir14-blip/classicmodels-analysis) | Projet M1 en binôme avec Nabiha Mahfooz. Requêtes SQL avancées, procédures stockées, fonctions et triggers, visualisations Python et notebooks d'analyse (RFM, corrélations, temporel, panier de produits, performance des employés) | `MySQL` `Python` `pandas` `seaborn` |
+| [📱 Réseaux sociaux et bien-être mental](https://github.com/awatifbechir14-blip/reseaux-sociaux-bien-etre-mental-python) | Projet en binôme avec Nabiha Mahfooz : enquête de 481 répondants, nettoyage et scores composites, segmentation KMeans en 3 profils, régression logistique (89,7 % de précision sur l'échantillon de test) | `Python` `pandas` `scikit-learn` `seaborn` |
 
 ### 🧩 Conception & Business Intelligence
 
@@ -75,6 +77,12 @@ Je m'intéresse aussi à la **transformation digitale des entreprises** dans des
 |---|---|---|
 | [🚗 UniGo — application de covoiturage étudiant](https://github.com/awatifbechir14-blip/unigo-covoiturage-etudiant-conception) | Projet MasterLab, groupe de 8 étudiants (Masters BIDABI et Conseil). Conception fonctionnelle : parcours utilisateur, 7 écrans, workflows passager et conducteur, modèle de données, flux d'automatisation et KPI. Cahier des charges de 36 pages et livrable technique de 48 pages | `Conception fonctionnelle` `Modélisation` `draw.io` |
 
+### 🔐 Mathématiques & Cryptographie
+
+| Projet | Description | Stack |
+|---|---|---|
+| [🧮 TP du M2 : Huffman, chiffrement monoalphabétique, session TLS](https://github.com/awatifbechir14-blip/tp-m2-bidabi-compression-et-cryptographie) | Codage de Huffman (gain de 17,7 % face à un code fixe de 5 bits), attaque par analyse des fréquences d'un chiffrement monoalphabétique, Diffie-Hellman, RSA et ECDSA codés à la main | `Python` `Jupyter` `matplotlib` |
+
 ### 🔴 Big Data & Streaming
 
 [![pyspark-homicides-usa-analyse-exploratoire](https://github-readme-stats.vercel.app/api/pin/?username=awatifbechir14-blip&repo=pyspark-homicides-usa-analyse-exploratoire&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=2F5597&icon_color=9BB7E0&text_color=FFFFFF)](https://github.com/awatifbechir14-blip/pyspark-homicides-usa-analyse-exploratoire)
@@ -83,7 +91,7 @@ Je m'intéresse aussi à la **transformation digitale des entreprises** dans des
 | Projet | Description | Stack |
 |---|---|---|
 | [🔍 Homicides aux États-Unis — analyse exploratoire PySpark](https://github.com/awatifbechir14-blip/pyspark-homicides-usa-analyse-exploratoire) | Projet de groupe M1 : 910 416 homicides du FBI (1976-2024) analysés avec PySpark ; ma part : l'analyse exploratoire (évolution, États, armes, profil des victimes, affaires non résolues) et la présentation orale | `Python` `PySpark` `Google Colab` |
-| [🫀 Surveillance de la tension artérielle](https://github.com/awatifbechir14-blip/Projet-DataScience-) | Pipeline temps réel Kafka → Elasticsearch → Kibana : ingestion des mesures, détection d'anomalies (3 seuils d'alerte, seuils FHIR), alertes et tableaux de bord de suivi, le tout dans 4 services Docker | `Python` `Kafka` `Elasticsearch` `Kibana` `Docker` |
+| [🫀 Surveillance de la tension artérielle](https://github.com/awatifbechir14-blip/Projet-DataScience-) | Pipeline temps réel Kafka → Elasticsearch → Kibana : ingestion des mesures, détection d'anomalies (3 seuils d'alerte, seuils FHIR), alertes et tableaux de bord de suivi, le tout dans 4 services Docker. Projet en binôme avec Nabiha Mahfooz | `Python` `Kafka` `Elasticsearch` `Kibana` `Docker` |
 
 ### 🤖 Machine Learning & MLOps
 
